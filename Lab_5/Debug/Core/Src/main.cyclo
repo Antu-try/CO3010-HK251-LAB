@@ -1,0 +1,11 @@
+../Core/Src/main.c:76:6:HAL_UART_RxCpltCallback	3
+../Core/Src/main.c:87:6:command_parser_fsm	15
+../Core/Src/main.c:123:6:uart_communiation_fsm	7
+../Core/Src/main.c:156:5:main	3
+../Core/Src/main.c:229:6:SystemClock_Config	4
+../Core/Src/main.c:273:13:MX_ADC1_Init	3
+../Core/Src/main.c:320:13:MX_TIM2_Init	4
+../Core/Src/main.c:365:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:398:13:MX_GPIO_Init	1
+../Core/Src/main.c:422:6:HAL_TIM_PeriodElapsedCallback	1
+../Core/Src/main.c:431:6:Error_Handler	1
